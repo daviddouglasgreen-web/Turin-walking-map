@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_bd07bf58dee0a8d9b6b7d7bfd836d6a3 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_bd07bf58dee0a8d9b6b7d7bfd836d6a3" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_bd07bf58dee0a8d9b6b7d7bfd836d6a3 = L.map(
+                "map_bd07bf58dee0a8d9b6b7d7bfd836d6a3",
+                {
+                    center: [45.0703, 7.6869],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 14,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d1e513e98e139fdbb4aa15260f8b9641 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+            var marker_9751e1ccf481b4304d648f79c99f57ff = L.marker(
+                [45.0704, 7.6868],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_cf335bb53a69060d316f2c4909ecd549 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9c4d690dde4f005ad28715dfb1a1ce98 = $(`<div id="html_9c4d690dde4f005ad28715dfb1a1ce98" style="width: 100.0%; height: 100.0%;">Piazza Castello</div>`)[0];
+            popup_cf335bb53a69060d316f2c4909ecd549.setContent(html_9c4d690dde4f005ad28715dfb1a1ce98);
+        
+
+        marker_9751e1ccf481b4304d648f79c99f57ff.bindPopup(popup_cf335bb53a69060d316f2c4909ecd549)
+        ;
+
+        
+    
+    
+            var marker_7621df53284a4752a084d8fd1a9eb2a4 = L.marker(
+                [45.0721, 7.6869],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_00cbce5f6c4bd86438e8e185843d0554 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_0d8fc32ae32467cbb37deb8445c0e1e5 = $(`<div id="html_0d8fc32ae32467cbb37deb8445c0e1e5" style="width: 100.0%; height: 100.0%;">Royal Palace Courtyard</div>`)[0];
+            popup_00cbce5f6c4bd86438e8e185843d0554.setContent(html_0d8fc32ae32467cbb37deb8445c0e1e5);
+        
+
+        marker_7621df53284a4752a084d8fd1a9eb2a4.bindPopup(popup_00cbce5f6c4bd86438e8e185843d0554)
+        ;
+
+        
+    
+    
+            var marker_c72a5d64e2491f8d548882ef62ea7103 = L.marker(
+                [45.0728, 7.6857],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_d7b115d8ca075e0fabb080b02ad2962f = L.popup({"maxWidth": "100%"});
+
+        
+            var html_bfbc84af78cceb5ede67a10ff107665b = $(`<div id="html_bfbc84af78cceb5ede67a10ff107665b" style="width: 100.0%; height: 100.0%;">Cathedral of San Giovanni</div>`)[0];
+            popup_d7b115d8ca075e0fabb080b02ad2962f.setContent(html_bfbc84af78cceb5ede67a10ff107665b);
+        
+
+        marker_c72a5d64e2491f8d548882ef62ea7103.bindPopup(popup_d7b115d8ca075e0fabb080b02ad2962f)
+        ;
+
+        
+    
+    
+            var marker_aeca3bedba27c1d510e2952c935edf02 = L.marker(
+                [45.0665, 7.6825],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_2ac8dc77738b93e22f77baa9b27660a1 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_55448bc10daa6f5dfd107042282b148c = $(`<div id="html_55448bc10daa6f5dfd107042282b148c" style="width: 100.0%; height: 100.0%;">Piazza San Carlo</div>`)[0];
+            popup_2ac8dc77738b93e22f77baa9b27660a1.setContent(html_55448bc10daa6f5dfd107042282b148c);
+        
+
+        marker_aeca3bedba27c1d510e2952c935edf02.bindPopup(popup_2ac8dc77738b93e22f77baa9b27660a1)
+        ;
+
+        
+    
+    
+            var marker_b5368bb7c5d837cf58dd12323bb3a832 = L.marker(
+                [45.0664, 7.6828],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_1f38a8b0d1cace34bfc78b8434cdf403 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b166d11e3f278110e79676d1a74911aa = $(`<div id="html_b166d11e3f278110e79676d1a74911aa" style="width: 100.0%; height: 100.0%;">Caffè Torino</div>`)[0];
+            popup_1f38a8b0d1cace34bfc78b8434cdf403.setContent(html_b166d11e3f278110e79676d1a74911aa);
+        
+
+        marker_b5368bb7c5d837cf58dd12323bb3a832.bindPopup(popup_1f38a8b0d1cace34bfc78b8434cdf403)
+        ;
+
+        
+    
+    
+            var marker_37d107de8fac631b311f6073eb5ada91 = L.marker(
+                [45.0678, 7.693],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_bf21dc6ed18d2c841d3ef06996050cf2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_66814542318596b119b131d1f1a380d1 = $(`<div id="html_66814542318596b119b131d1f1a380d1" style="width: 100.0%; height: 100.0%;">Mole Antonelliana</div>`)[0];
+            popup_bf21dc6ed18d2c841d3ef06996050cf2.setContent(html_66814542318596b119b131d1f1a380d1);
+        
+
+        marker_37d107de8fac631b311f6073eb5ada91.bindPopup(popup_bf21dc6ed18d2c841d3ef06996050cf2)
+        ;
+
+        
+    
+    
+            var marker_ebde2ff7e6bc8b4bfbd6bfe774db8b46 = L.marker(
+                [45.0648, 7.6972],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_26aab704d36631a5c1efce70d51d1e9c = L.popup({"maxWidth": "100%"});
+
+        
+            var html_7b5afe3892a09f5c8f8bb052309d8b89 = $(`<div id="html_7b5afe3892a09f5c8f8bb052309d8b89" style="width: 100.0%; height: 100.0%;">Piazza Vittorio Veneto</div>`)[0];
+            popup_26aab704d36631a5c1efce70d51d1e9c.setContent(html_7b5afe3892a09f5c8f8bb052309d8b89);
+        
+
+        marker_ebde2ff7e6bc8b4bfbd6bfe774db8b46.bindPopup(popup_26aab704d36631a5c1efce70d51d1e9c)
+        ;
+
+        
+    
+    
+            var marker_c47d2b6250e38e6e55c3d3db99f2392d = L.marker(
+                [45.0628, 7.7021],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_be4a3dec801b665204133203a1b49550 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f1af30271a1fd0df8cf2109f9bf97993 = $(`<div id="html_f1af30271a1fd0df8cf2109f9bf97993" style="width: 100.0%; height: 100.0%;">Gran Madre di Dio</div>`)[0];
+            popup_be4a3dec801b665204133203a1b49550.setContent(html_f1af30271a1fd0df8cf2109f9bf97993);
+        
+
+        marker_c47d2b6250e38e6e55c3d3db99f2392d.bindPopup(popup_be4a3dec801b665204133203a1b49550)
+        ;
+
+        
+    
+    
+            var marker_01cf8e577ca230ece69d9a82220e0aa1 = L.marker(
+                [45.0568, 7.7084],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_033f4f4dbd945681a724190803977ca4 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_b39402f868a49d915cff307bfec27163 = $(`<div id="html_b39402f868a49d915cff307bfec27163" style="width: 100.0%; height: 100.0%;">Monte dei Cappuccini</div>`)[0];
+            popup_033f4f4dbd945681a724190803977ca4.setContent(html_b39402f868a49d915cff307bfec27163);
+        
+
+        marker_01cf8e577ca230ece69d9a82220e0aa1.bindPopup(popup_033f4f4dbd945681a724190803977ca4)
+        ;
+
+        
+    
+    
+            var marker_044ded755688e75d4a249377311eaf92 = L.marker(
+                [45.0734, 7.6814],
+                {}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+    
+        var popup_974fd9be2d73aa9920141f22f7e3cfde = L.popup({"maxWidth": "100%"});
+
+        
+            var html_cf6c83a421ef6f92cf9535d519423997 = $(`<div id="html_cf6c83a421ef6f92cf9535d519423997" style="width: 100.0%; height: 100.0%;">Quadrilatero Romano</div>`)[0];
+            popup_974fd9be2d73aa9920141f22f7e3cfde.setContent(html_cf6c83a421ef6f92cf9535d519423997);
+        
+
+        marker_044ded755688e75d4a249377311eaf92.bindPopup(popup_974fd9be2d73aa9920141f22f7e3cfde)
+        ;
+
+        
+    
+    
+            var poly_line_ae7b51afc2231653aac88cef3b6066ea = L.polyline(
+                [[45.0704, 7.6868], [45.0721, 7.6869], [45.0728, 7.6857], [45.0665, 7.6825], [45.0664, 7.6828], [45.0678, 7.693], [45.0648, 7.6972], [45.0628, 7.7021], [45.0568, 7.7084], [45.0734, 7.6814]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_bd07bf58dee0a8d9b6b7d7bfd836d6a3);
+        
+</script>
+</html>
